@@ -1,4 +1,4 @@
-# Geckofox
+# Clibore
 [使用方法などはこちらのページへ](https://tamaina.github.io/products/laptimer/v2.0/)
 
 # 使い方（かんたんに）
